@@ -1,12 +1,12 @@
 [
   {
     "Contractor": "Independence Excavating",
-    "Date": "2026-11-30",
-    "EquipmentID": "103-00005",
-    "InspectionTime": "2026-11-30T12:12:21Z",
+    "Date": "2026-12-01",
+    "EquipmentID": "10600001",
+    "InspectionTime": "2026-12-01T12:05:34Z",
     "InspectionType": "General Equipment Inspection",
     "Make": "Cat",
-    "Model": "D6",
+    "Model": "Do",
     "OverallStatus": "Pass"
   }
 ]
