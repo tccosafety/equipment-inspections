@@ -18,5 +18,15 @@
     "Make": "Haul truck",
     "Model": "CAT 773",
     "OverallStatus": "Pass"
+  },
+  {
+    "Contractor": "Independence Excavating",
+    "Date": "2026-12-03",
+    "EquipmentID": "Rtl-10202",
+    "InspectionTime": "2026-12-03T19:39:01Z",
+    "InspectionType": "General Equipment Inspection",
+    "Make": "Cat",
+    "Model": "749",
+    "OverallStatus": "Pass"
   }
 ]
