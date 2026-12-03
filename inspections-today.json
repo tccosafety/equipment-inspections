@@ -1,52 +1,12 @@
 [
   {
     "Contractor": "Independence Excavating",
-    "Date": "2026-12-02",
+    "Date": "2026-12-03",
     "EquipmentID": "103-00005",
-    "InspectionTime": "2026-12-02T12:10:41Z",
+    "InspectionTime": "2026-12-03T12:13:37Z",
     "InspectionType": "General Equipment Inspection",
     "Make": "Cat",
     "Model": "D6",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-02",
-    "EquipmentID": "134-04435",
-    "InspectionTime": "2026-12-02T12:27:12Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Cat",
-    "Model": "745",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-02",
-    "EquipmentID": "136-02603",
-    "InspectionTime": "2026-12-02T12:17:43Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Haul truck",
-    "Model": "Cat775",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-02",
-    "EquipmentID": "143-06460",
-    "InspectionTime": "2026-12-02T11:53:06Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Cat",
-    "Model": "825H",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-02",
-    "EquipmentID": "RTL-10200",
-    "InspectionTime": "2026-12-02T12:13:35Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Cat",
-    "Model": "745",
     "OverallStatus": "Pass"
   }
 ]
