@@ -32,6 +32,16 @@
   {
     "Contractor": "Independence Excavating",
     "Date": "2026-12-04",
+    "EquipmentID": "134-02601",
+    "InspectionTime": "2026-12-04T13:14:17Z",
+    "InspectionType": "General Equipment Inspection",
+    "Make": "Haul truck",
+    "Model": "Cat 745",
+    "OverallStatus": "Pass"
+  },
+  {
+    "Contractor": "Independence Excavating",
+    "Date": "2026-12-04",
     "EquipmentID": "134-04435",
     "InspectionTime": "2026-12-04T12:15:28Z",
     "InspectionType": "General Equipment Inspection",
