@@ -1,72 +1,12 @@
 [
   {
     "Contractor": "Independence Excavating",
-    "Date": "2026-12-08",
-    "EquipmentID": "03",
-    "InspectionTime": "2026-12-08T13:32:33Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Cat",
-    "Model": "775",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-08",
-    "EquipmentID": "103-00004",
-    "InspectionTime": "2026-12-08T12:13:13Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Cat",
-    "Model": "D6",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-08",
-    "EquipmentID": "10600001",
-    "InspectionTime": "2026-12-08T12:03:47Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Cat",
-    "Model": "D9",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-08",
-    "EquipmentID": "122-00015",
-    "InspectionTime": "2026-12-08T12:11:55Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Cat",
-    "Model": "323",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-08",
-    "EquipmentID": "136-02602",
-    "InspectionTime": "2026-12-08T12:21:34Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Cat",
-    "Model": "775",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-08",
-    "EquipmentID": "136-04560",
-    "InspectionTime": "2026-12-08T12:21:57Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Haul truck",
-    "Model": "Cat 773",
-    "OverallStatus": "Fail"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-08",
+    "Date": "2026-12-09",
     "EquipmentID": "143-06460",
-    "InspectionTime": "2026-12-08T12:24:02Z",
+    "InspectionTime": "2026-12-09T12:10:40Z",
     "InspectionType": "General Equipment Inspection",
     "Make": "Cat",
-    "Model": "825H",
+    "Model": "826H",
     "OverallStatus": "Pass"
   }
 ]
