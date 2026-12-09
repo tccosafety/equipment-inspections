@@ -12,6 +12,16 @@
   {
     "Contractor": "Independence Excavating",
     "Date": "2026-12-09",
+    "EquipmentID": "134-00003",
+    "InspectionTime": "2026-12-09T12:20:13Z",
+    "InspectionType": "General Equipment Inspection",
+    "Make": "Cat",
+    "Model": "745",
+    "OverallStatus": "Pass"
+  },
+  {
+    "Contractor": "Independence Excavating",
+    "Date": "2026-12-09",
     "EquipmentID": "143-06460",
     "InspectionTime": "2026-12-09T12:10:40Z",
     "InspectionType": "General Equipment Inspection",
