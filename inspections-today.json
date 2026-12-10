@@ -1,42 +1,12 @@
 [
   {
     "Contractor": "Independence Excavating",
-    "Date": "2026-12-09",
-    "EquipmentID": "103-00004",
-    "InspectionTime": "2026-12-09T12:17:42Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Cat",
-    "Model": "D6",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-09",
-    "EquipmentID": "120-00019",
-    "InspectionTime": "2026-12-09T12:26:23Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Komatsu",
-    "Model": "Pc88",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-09",
-    "EquipmentID": "134-00003",
-    "InspectionTime": "2026-12-09T12:20:13Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Cat",
-    "Model": "745",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-09",
+    "Date": "2026-12-10",
     "EquipmentID": "143-06460",
-    "InspectionTime": "2026-12-09T12:10:40Z",
+    "InspectionTime": "2026-12-10T12:14:01Z",
     "InspectionType": "General Equipment Inspection",
     "Make": "Cat",
-    "Model": "826H",
+    "Model": "825H",
     "OverallStatus": "Pass"
   }
 ]
