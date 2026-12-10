@@ -8,5 +8,15 @@
     "Make": "Cat",
     "Model": "825H",
     "OverallStatus": "Pass"
+  },
+  {
+    "Contractor": "Independence Excavating",
+    "Date": "2026-12-10",
+    "EquipmentID": "Rtl-10200",
+    "InspectionTime": "2026-12-10T12:14:48Z",
+    "InspectionType": "General Equipment Inspection",
+    "Make": "Cat",
+    "Model": "745",
+    "OverallStatus": "Pass"
   }
 ]
