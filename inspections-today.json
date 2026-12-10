@@ -12,6 +12,16 @@
   {
     "Contractor": "Independence Excavating",
     "Date": "2026-12-10",
+    "EquipmentID": "120-00019",
+    "InspectionTime": "2026-12-10T12:22:56Z",
+    "InspectionType": "General Equipment Inspection",
+    "Make": "Komatsu",
+    "Model": "Pc88",
+    "OverallStatus": "Pass"
+  },
+  {
+    "Contractor": "Independence Excavating",
+    "Date": "2026-12-10",
     "EquipmentID": "136-04560",
     "InspectionTime": "2026-12-10T12:18:54Z",
     "InspectionType": "General Equipment Inspection",
