@@ -1,72 +1,12 @@
 [
   {
     "Contractor": "Independence Excavating",
-    "Date": "2026-12-10",
-    "EquipmentID": "103-00004",
-    "InspectionTime": "2026-12-10T12:20:08Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Cat",
-    "Model": "D6",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-10",
-    "EquipmentID": "10600001",
-    "InspectionTime": "2026-12-10T14:25:38Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Cat",
-    "Model": "Do",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-10",
-    "EquipmentID": "120-00019",
-    "InspectionTime": "2026-12-10T12:22:56Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Komatsu",
-    "Model": "Pc88",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-10",
-    "EquipmentID": "136-04560",
-    "InspectionTime": "2026-12-10T12:18:54Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Haul truck",
-    "Model": "Cat 773",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "EquipmentID": "143-06460",
-    "InspectionTime": "2026-12-10T12:14:01Z",
+    "InspectionTime": "2026-12-11T12:09:31Z",
     "InspectionType": "General Equipment Inspection",
     "Make": "Cat",
     "Model": "825H",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-10",
-    "EquipmentID": "Rtl-10200",
-    "InspectionTime": "2026-12-10T12:14:48Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Cat",
-    "Model": "745",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-10",
-    "EquipmentID": "Rtl-10202",
-    "InspectionTime": "2026-12-10T12:19:23Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Cat",
-    "Model": "749",
     "OverallStatus": "Pass"
   }
 ]
