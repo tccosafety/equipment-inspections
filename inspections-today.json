@@ -1,22 +1,12 @@
 [
   {
     "Contractor": "Independence Excavating",
-    "Date": "2026-12-15",
+    "Date": "2026-12-16",
     "EquipmentID": "103-00004",
-    "InspectionTime": "2026-12-15T11:57:15Z",
+    "InspectionTime": "2026-12-16T11:06:32Z",
     "InspectionType": "General Equipment Inspection",
     "Make": "Cat",
     "Model": "D6",
     "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-15",
-    "EquipmentID": "RTL-10202",
-    "InspectionTime": "2026-12-15T12:07:07Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "CAT",
-    "Model": "740 Artic Dump No Tailgate",
-    "OverallStatus": "Fail"
   }
 ]
