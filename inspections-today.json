@@ -48,5 +48,15 @@
     "Make": "Cat",
     "Model": "745",
     "OverallStatus": "Pass"
+  },
+  {
+    "Contractor": "Independence Excavating",
+    "Date": "2026-12-17",
+    "EquipmentID": "RTL-10202",
+    "InspectionTime": "2026-12-17T13:59:42Z",
+    "InspectionType": "General Equipment Inspection",
+    "Make": "CAT",
+    "Model": "740 Artic Dump no tailgate",
+    "OverallStatus": "Pass"
   }
 ]
