@@ -1,62 +1,12 @@
 [
   {
     "Contractor": "Independence Excavating",
-    "Date": "2026-12-16",
+    "Date": "2026-12-17",
     "EquipmentID": "103-00004",
-    "InspectionTime": "2026-12-16T11:06:32Z",
+    "InspectionTime": "2026-12-17T12:04:44Z",
     "InspectionType": "General Equipment Inspection",
     "Make": "Cat",
     "Model": "D6",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-16",
-    "EquipmentID": "134-004430",
-    "InspectionTime": "2026-12-16T13:17:58Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Cat",
-    "Model": "740",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-16",
-    "EquipmentID": "136-02602",
-    "InspectionTime": "2026-12-16T16:36:19Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Cat 775",
-    "Model": "Cat 775",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-16",
-    "EquipmentID": "2603",
-    "InspectionTime": "2026-12-16T16:33:16Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Cat",
-    "Model": "775",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-16",
-    "EquipmentID": "Rtl-10200",
-    "InspectionTime": "2026-12-16T12:10:04Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Cat",
-    "Model": "745",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-16",
-    "EquipmentID": "RTL-10202",
-    "InspectionTime": "2026-12-16T11:29:41Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "CAT",
-    "Model": "740 Artic Dump No Tailgate",
-    "OverallStatus": "Pass"
+    "OverallStatus": "Fail"
   }
 ]
