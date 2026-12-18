@@ -22,6 +22,16 @@
   {
     "Contractor": "Independence Excavating",
     "Date": "2026-12-18",
+    "EquipmentID": "140-00007",
+    "InspectionTime": "2026-12-18T12:20:10Z",
+    "InspectionType": "General Equipment Inspection",
+    "Make": "Car",
+    "Model": "CS56B (roller)",
+    "OverallStatus": "Pass"
+  },
+  {
+    "Contractor": "Independence Excavating",
+    "Date": "2026-12-18",
     "EquipmentID": "143-06460",
     "InspectionTime": "2026-12-18T12:16:15Z",
     "InspectionType": "General Equipment Inspection",
