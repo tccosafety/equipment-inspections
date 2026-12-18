@@ -12,6 +12,16 @@
   {
     "Contractor": "Independence Excavating",
     "Date": "2026-12-18",
+    "EquipmentID": "134-00003",
+    "InspectionTime": "2026-12-18T16:21:51Z",
+    "InspectionType": "General Equipment Inspection",
+    "Make": "CAT",
+    "Model": "745 Artic Dump",
+    "OverallStatus": "Pass"
+  },
+  {
+    "Contractor": "Independence Excavating",
+    "Date": "2026-12-18",
     "EquipmentID": "136-02602",
     "InspectionTime": "2026-12-18T12:15:28Z",
     "InspectionType": "General Equipment Inspection",
