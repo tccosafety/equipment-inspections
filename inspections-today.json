@@ -2,6 +2,16 @@
   {
     "Contractor": "Independence Excavating",
     "Date": "2026-12-22",
+    "EquipmentID": "134-02503",
+    "InspectionTime": "2026-12-22T12:19:21Z",
+    "InspectionType": "General Equipment Inspection",
+    "Make": "CAT",
+    "Model": "Silverback 745 Independence",
+    "OverallStatus": "Pass"
+  },
+  {
+    "Contractor": "Independence Excavating",
+    "Date": "2026-12-22",
     "EquipmentID": "143-06460",
     "InspectionTime": "2026-12-22T12:11:54Z",
     "InspectionType": "General Equipment Inspection",
