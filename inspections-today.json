@@ -1,52 +1,12 @@
 [
   {
     "Contractor": "Independence Excavating",
-    "Date": "2026-12-22",
-    "EquipmentID": "134-00003",
-    "InspectionTime": "2026-12-22T13:46:08Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Cat",
-    "Model": "745",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-22",
-    "EquipmentID": "134-02503",
-    "InspectionTime": "2026-12-22T12:19:21Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "CAT",
-    "Model": "Silverback 745 Independence",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-22",
-    "EquipmentID": "136-02602",
-    "InspectionTime": "2026-12-22T12:23:46Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Cat 775",
-    "Model": "Cat 775",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-22",
+    "Date": "2026-12-28",
     "EquipmentID": "143-06460",
-    "InspectionTime": "2026-12-22T12:11:54Z",
+    "InspectionTime": "2026-12-28T12:07:35Z",
     "InspectionType": "General Equipment Inspection",
     "Make": "Cat",
     "Model": "825H",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-22",
-    "EquipmentID": "Rtl-10200",
-    "InspectionTime": "2026-12-22T12:09:52Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Cat",
-    "Model": "745",
     "OverallStatus": "Pass"
   }
 ]
