@@ -1,32 +1,12 @@
 [
   {
     "Contractor": "Independence Excavating",
-    "Date": "2026-12-28",
+    "Date": "2026-12-29",
     "EquipmentID": "103-00004",
-    "InspectionTime": "2026-12-28T12:13:12Z",
+    "InspectionTime": "2026-12-29T12:11:11Z",
     "InspectionType": "General Equipment Inspection",
     "Make": "Cat",
     "Model": "D6",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-28",
-    "EquipmentID": "134-04435",
-    "InspectionTime": "2026-12-28T13:02:41Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Cat",
-    "Model": "745",
-    "OverallStatus": "Pass"
-  },
-  {
-    "Contractor": "Independence Excavating",
-    "Date": "2026-12-28",
-    "EquipmentID": "143-06460",
-    "InspectionTime": "2026-12-28T12:07:35Z",
-    "InspectionType": "General Equipment Inspection",
-    "Make": "Cat",
-    "Model": "825H",
     "OverallStatus": "Pass"
   }
 ]
